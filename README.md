@@ -1,0 +1,2 @@
+# Commercial-Property-Owners-Maximize-Tax-Savings-with-Cost-Segregation-CRE
+Commercial property owners can maximize tax savings with Cost Segregation CRE's engineering-based cost segregation studies. Accelerate depreciation, improve cash flow, reduce tax liability, and stay IRS compliant. Serving all commercial property types with accurate, customized solutions. Learn more: https://www.costsegregationcre.com/
